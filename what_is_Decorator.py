@@ -32,6 +32,14 @@ import time
 from functools import wraps
 
 def timer(func):
+    # wraps 复制了什么
+    # __name__	函数名称
+    # __doc__	文档字符串
+    # __module__	所属模块
+    # __annotations__	类型注解
+    # __qualname__	限定名称
+    # __wrapped__	指向原函数
+
     @wraps(func)
     def wrapper(*args, **kwargs):
         
