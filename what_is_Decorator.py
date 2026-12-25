@@ -38,6 +38,12 @@ def timer(func):
         start = time.perf_counter()
         
         try:
+            # *args 会把多余的位置参数收集成一个 tuple（元组）
+            # **kwargs 的作用是：接收任意数量的关键字参数，并将它们打包成一个字典（dict)
+            # def func(**kwargs):
+            # print(kwargs)
+            # func(name="Tom", age=25, score=90)
+            # 输出: {'name': 'Tom', 'age': 25, 'score': 90}
             return func(*args, **kwargs)
 
         finally:
